@@ -1,8 +1,8 @@
 {
-    "apkUrl": "https://github.com/Utshox/streambert-releases/releases/download/v1.91/streambert-v1.91.apk",
-    "changelog": "v1.91: Live TV no longer crashes with playlists that list a channel twice; channels start with less buffering and closer to live; All shows live channels only, movies stay under VOD; on the phone, hold it upright to watch with the channel list below; clear message when the TV provider's server is down.",
-    "versionCode": 92,
-    "versionName": "1.91",
+    "apkUrl": "https://github.com/Utshox/streambert-releases/releases/download/v1.92/streambert-v1.92.apk",
+    "changelog": "v1.92: On the TV, add your playlist from your phone: open Settings, choose Add from phone, scan the QR code and paste the link. Short links (like bit.ly) now work for playlists. The TV remote no longer gets stuck in the playlist link box.",
+    "versionCode": 93,
+    "versionName": "1.92",
     "targets": [
         "phone",
         "tv"
