@@ -1,8 +1,8 @@
 {
-    "apkUrl": "https://github.com/Utshox/streambert-releases/releases/download/v1.92/streambert-v1.92.apk",
-    "changelog": "v1.92: On the TV, add your playlist from your phone: open Settings, choose Add from phone, scan the QR code and paste the link. Short links (like bit.ly) now work for playlists. The TV remote no longer gets stuck in the playlist link box.",
-    "versionCode": 93,
-    "versionName": "1.92",
+    "apkUrl": "https://github.com/Utshox/streambert-releases/releases/download/v1.93/streambert-v1.93.apk",
+    "changelog": "v1.93: Live TV private channels now have their own category, opened with a PIN.",
+    "versionCode": 94,
+    "versionName": "1.93",
     "targets": [
         "phone",
         "tv"
