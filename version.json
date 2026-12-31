@@ -1,8 +1,8 @@
 {
-    "apkUrl": "https://github.com/Utshox/streambert-releases/releases/download/v1.93/streambert-v1.93.apk",
-    "changelog": "v1.93: Live TV private channels now have their own category, opened with a PIN.",
-    "versionCode": 94,
-    "versionName": "1.93",
+    "apkUrl": "https://github.com/Utshox/streambert-releases/releases/download/v1.94/streambert-v1.94.apk",
+    "changelog": "v1.94: Live TV private channels stay locked even when the provider has a server problem. Live TV now tells you when no playlist is added, or when yours could not be loaded.",
+    "versionCode": 95,
+    "versionName": "1.94",
     "targets": [
         "phone",
         "tv"
